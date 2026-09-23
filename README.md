@@ -157,3 +157,9 @@ The game features a graphical interface implemented in `GameGUI.java`.
 ├── StressTest.java   # Testing framework
 └── _Interface.java   # RMI interfaces
 ```
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
