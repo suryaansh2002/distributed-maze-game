@@ -160,6 +160,10 @@ The game features a graphical interface implemented in `GameGUI.java`.
 
 ---
 
+## Credits
+
+Built as a team project for CS5223 Distributed Systems at NUS.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
